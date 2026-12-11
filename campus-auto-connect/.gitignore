@@ -1,0 +1,8 @@
+credentials.bin
+credentials.tmp
+campus.log*
+watchdog.log*
+instance.lock
+watchdog.lock
+stop.flag
+__pycache__/

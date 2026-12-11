@@ -1,0 +1,9 @@
+{
+  "check_interval_seconds": 20,
+  "failure_threshold": 3,
+  "retry_seconds": 60,
+  "max_retry_seconds": 60,
+  "timeout_seconds": 5,
+  "browser_timeout_seconds": 30,
+  "browser_verify_seconds": 45
+}
