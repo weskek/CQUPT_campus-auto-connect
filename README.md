@@ -30,7 +30,7 @@ Python 依赖固定在 [requirements.txt](campus-auto-connect/requirements.txt)�
 - [查看使用说明](campus-distribution/使用说明.md)
 - [查看 SHA256 校验值](campus-distribution/releases/SHA256SUMS.txt)
 
-需要查看或修改源码时，直接进入本仓库的 [`campus-auto-connect/`](campus-auto-connect/) 目录。发行包文件和构建缓存已加入忽略规则，个人凭据与运行数据不会纳入仓库。
+需要查看或修改源码时，直接进入本仓库的 [`campus-auto-connect/`](campus-auto-connect/) 目录。构建缓存、个人凭据与运行数据会被忽略；本目录中的公开成品 ZIP 则已随仓库提供。
 
 ## 隐私与使用边界
 
