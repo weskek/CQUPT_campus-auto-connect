@@ -19,9 +19,7 @@
 **/.pytest_cache/
 **/.mypy_cache/
 
-# Package build output and generated archives
+# Package build output and caches
 **/.build/
 **/.build-env/
 **/packages/
-/campus-distribution/releases/*.zip
-/campus-distribution/releases/SHA256SUMS.txt

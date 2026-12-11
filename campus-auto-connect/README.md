@@ -18,9 +18,9 @@
 - setup.cmd：重新输入账号、密码并选择运营商，Windows DPAPI 加密保存。修改后重启程序生效。
 - enable-startup.cmd：当前 Windows 用户登录后自动启动。
 - disable-startup.cmd：取消自动启动；不停止当前进程。
-- install-dependencies.cmd：在 runtime.json 指定的 Python 环境安装依赖。
+- install-dependencies.cmd：创建本地 Python 虚拟环境、安装依赖并生成本机 runtime.json。首次安装需要联网。
 
-固定使用 runtime.json 指定的 Python，无需手动 conda activate。配置账号时可选择联通、移动、电信或教师；使用现有 Edge，无需额外下载 Chromium。保持文件夹位置固定；设置自动启动后不要移动。
+依赖安装脚本会发现可用的 64 位 Python 3.10+；找不到时可手动指定路径。配置账号时可选择联通、移动、电信或教师；使用现有 Edge，无需额外下载 Chromium。保持文件夹位置固定；设置自动启动后不要移动。
 
 ## 测试
 

@@ -1,0 +1,1 @@
+deb204312f2739e2a8564d7e691ea607ea06c86aaa2c088f851c7a1bb4cf26f2  CampusConnect-Windows-x64-v1.1.0.zip

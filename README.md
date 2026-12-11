@@ -22,9 +22,15 @@ Windows 后台校园网重连工具，适配登录地址 `http://192.168.200.2/`
 
 Python 依赖固定在 [requirements.txt](campus-auto-connect/requirements.txt)；配置脚本会建立本地虚拟环境并生成 `runtime.json`。
 
-## 免 Python 发行包
+## 直接下载使用
 
-发行包构建脚本与完整使用说明位于 `campus-distribution`。在 64 位 Python 3.10 环境按其中的 [README](campus-distribution/README.md) 和 [使用说明](campus-distribution/使用说明.md) 操作，可生成源码 ZIP 和免 Python Windows ZIP。生成的 ZIP 不纳入源码仓库；本仓库忽略构建目录、运行数据和发布压缩包。
+免 Python Windows 成品包已放在仓库中，普通用户不需要安装 Python，也不需要自行生成 ZIP：
+
+- [下载免 Python Windows 版 v1.1.0](campus-distribution/releases/CampusConnect-Windows-x64-v1.1.0.zip)
+- [查看使用说明](campus-distribution/使用说明.md)
+- [查看 SHA256 校验值](campus-distribution/releases/SHA256SUMS.txt)
+
+需要查看或修改源码时，直接进入本仓库的 [`campus-auto-connect/`](campus-auto-connect/) 目录。发行包文件和构建缓存已加入忽略规则，个人凭据与运行数据不会纳入仓库。
 
 ## 隐私与使用边界
 

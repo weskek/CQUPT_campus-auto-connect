@@ -48,4 +48,4 @@ if ($LASTEXITCODE -ne 0) { throw '依赖安装失败。请先确保网络可用�
 if ($LASTEXITCODE -ne 0) { throw '依赖导入检查失败。' }
 $runtimeJson = @{ python = $venvPython } | ConvertTo-Json
 [IO.File]::WriteAllText((Join-Path $PSScriptRoot 'runtime.json'), $runtimeJson, [Text.UTF8Encoding]::new($false))
-Write-Host '依赖安装完成。接下来运行“1-配置账号密码.cmd”。无需手动激活环境。'
+Write-Host '依赖安装完成。接下来运行“setup.cmd”。无需手动激活环境。'
